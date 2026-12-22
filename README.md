@@ -4,6 +4,8 @@ Parche de traducción al español para **Verne World** (Super Famicom, Banpresto
 
 *Spanish translation patch for the Super Famicom RPG Verne World. A separate patch for the same Japanese ROM as the [English translation](https://github.com/RetchERez/Verne-World-English).*
 
+<img src="screenshots/VerneWorld_ES_v1.2.gif" width="512" alt="Verne World en español">
+
 **Descarga:** [VerneWorld_Spanish_v1.2.zip](VerneWorld_Spanish_v1.2.zip) (un parche BPS y LEEME.txt)
 
 Versiones anteriores: [v1.1](VerneWorld_Spanish_v1.1.zip), [v1.0](VerneWorld_Spanish_v1.0.zip)
