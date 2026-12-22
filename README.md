@@ -1,12 +1,12 @@
-# Verne World - Traducción al español v1.1
+# Verne World - Traducción al español v1.2
 
 Parche de traducción al español para **Verne World** (Super Famicom, Banpresto, 1995): todos los diálogos, la guía de anfitriones, los menús, los objetos, el combate, la pantalla de nombres, el logotipo de título y los créditos.
 
 *Spanish translation patch for the Super Famicom RPG Verne World. A separate patch for the same Japanese ROM as the [English translation](https://github.com/RetchERez/Verne-World-English).*
 
-**Descarga:** [VerneWorld_Spanish_v1.1.zip](VerneWorld_Spanish_v1.1.zip) (un parche BPS y LEEME.txt)
+**Descarga:** [VerneWorld_Spanish_v1.2.zip](VerneWorld_Spanish_v1.2.zip) (un parche BPS y LEEME.txt)
 
-Versión anterior: [VerneWorld_Spanish_v1.0.zip](VerneWorld_Spanish_v1.0.zip)
+Versiones anteriores: [v1.1](VerneWorld_Spanish_v1.1.zip), [v1.0](VerneWorld_Spanish_v1.0.zip)
 
 Necesitas tu propia ROM japonesa original, Verne World (Japan). No se incluye ningún archivo del juego.
 
@@ -24,7 +24,7 @@ Esta es una traducción automática hecha con Claude, dirigida por Retch.
 
 ```
 VERNE WORLD (SUPER FAMICOM) - TRADUCCIÓN AL ESPAÑOL
-Parche de traducción al español | v1.1 | 2026-12-21
+Parche de traducción al español | v1.2 | 2026-12-21
 
 Esta es una traducción automática hecha con Claude, dirigida por Retch.
 
@@ -37,7 +37,7 @@ japonesa limpia, no encima de la versión en inglés.
 
 SOBRE EL JUEGO
 Es el año 2028. Para celebrar los 200 años del nacimiento de Julio Verne,
-el parque temático Mundo Verne organiza una preinauguración especial, y
+el parque temático Verne World organiza una preinauguración especial, y
 un grupo de niños de todo el mundo está entre sus primeros visitantes.
 Los anfitriones del parque son robots que interpretan a los héroes de las
 novelas de Verne: Phileas Fogg, el capitán Nemo, el profesor Lidenbrock y
@@ -49,7 +49,7 @@ INICIO RÁPIDO
 1. Extrae este ZIP y guarda LEEME.txt como referencia
 2. Consigue tu propia ROM japonesa limpia y SIN CABECERA (ver ROM DE
    ORIGEN más abajo) y comprueba su SHA-1 o su CRC32 antes de parchear
-3. Aplica VerneWorld_ES_v1.1.bps con una de las herramientas de CÓMO PARCHEAR
+3. Aplica VerneWorld_ES_v1.2.bps con una de las herramientas de CÓMO PARCHEAR
 4. Compara la ROM parcheada con ROM PARCHEADA más abajo y a jugar
 
 ROM DE ORIGEN (necesaria, no incluida)
@@ -61,14 +61,14 @@ ROM DE ORIGEN (necesaria, no incluida)
 
 ROM PARCHEADA (lo que debes obtener)
   Tamaño:  4,194,304 bytes (32 Mbit, LoROM ampliada)
-  CRC32:   ab7d8ea1
-  SHA-1:   49cf90b6a33fb0f45dcffac2577d354c0997700b
-  SHA-256: 8025bda107e6f207c586c3d0f94ff080a6376d69adb1ffc7991d4c8eb9b65927
+  CRC32:   f27ee0b0
+  SHA-1:   209de5ed63f81fa795bbd23011e43b986c7158ef
+  SHA-256: c6566e10f0efca24ac5443885ef2a7fec1434e638a7529778895479dc0b3c050
 
 ARCHIVO DEL PARCHE
-  VerneWorld_ES_v1.1.bps (272,331 bytes)
-  SHA-1:   70a90b9221ad34b1910124b4bba6350c14ad1f56
-  SHA-256: d4530e1309faf055e955be2f29d79958d7b685309efc24db9d6d39cfbcb47098
+  VerneWorld_ES_v1.2.bps (270,563 bytes)
+  SHA-1:   abdbb736a0ec2724485fb6c5d59f2192b4fbc611
+  SHA-256: 07b26ed7d5c29c6ae8c6bbc0b51a952bc42fa37912c647152559d4d57acd01c6
 (No se indica el CRC32 del .bps: un archivo BPS termina con su propio
 CRC32, así que el CRC32 de cualquier archivo BPS intacto es siempre
 2144df1c. Usa SHA-1 o SHA-256.)
@@ -81,14 +81,14 @@ un juego roto.
 
 Floating IPS (Flips), Windows/Linux:
   1. Abre Flips y elige "Apply Patch"
-  2. Selecciona VerneWorld_ES_v1.1.bps y después tu ROM japonesa limpia
+  2. Selecciona VerneWorld_ES_v1.2.bps y después tu ROM japonesa limpia
   3. Guarda el resultado con otro nombre, por ejemplo
      "Verne World (ES).sfc"
   Si Flips dice que el parche no es para esta ROM, detente y no lo
   fuerces. Revisa los hashes de ROM DE ORIGEN y la sección sobre la
   cabecera más abajo.
   Línea de comandos:
-    flips --apply VerneWorld_ES_v1.1.bps "Verne World (Japan).sfc" "Verne World (ES).sfc"
+    flips --apply VerneWorld_ES_v1.2.bps "Verne World (Japan).sfc" "Verne World (ES).sfc"
 
 Parcheadores en línea:
   Los parcheadores en el navegador que aceptan BPS (por ejemplo Rom
@@ -129,7 +129,6 @@ QUÉ ESTÁ TRADUCIDO
     ñ, ¿ y ¡, números y signos, y los botones ATRÁS, SIG. y FIN
   - Los créditos, las pantallas de partidas, la configuración y todos los
     demás menús
-  - El logotipo de la pantalla de título, que ahora dice MUNDO VERNE
 
 CARACTERÍSTICAS
   - Una traducción completa al español con unas 4,500 cajas de diálogo,
@@ -177,11 +176,11 @@ NOTAS SOBRE LOS NOMBRES
     (Kei, Nikolai, David, Som, Xiaolin, Emma, Chris)
   - Las tiendas cuyo nombre ya está en inglés en el original japonés lo
     conservan en inglés (por ejemplo 80 Days Market o Mother Goose Cafe)
-  - El parque se llama Mundo Verne en todo el juego: en el logotipo de la
-    pantalla de título (con el monograma M.V.), en los diálogos, en la guía
-    y en los menús, y las iniciales de los artículos del parque son MV
+  - El parque se llama Verne World en todo el juego, como en el original
+    japonés, así que la pantalla de título conserva el logotipo original
+    VERNE WORLD con el monograma V.W.
   - El fondo de la pantalla de nombres y de la guía dice ahora
-    "BIENVENIDOS A MUNDO VERNE" y el título de la guía, "INFORMACIÓN"
+    "BIENVENIDOS A VERNE WORLD" y el título de la guía, "INFORMACIÓN"
   - Los pocos textos dibujados en inglés que quedan en el arte original,
     como "MISS!" o "STAND BY -OK-", también están en inglés en la versión
     japonesa y se dejan así
@@ -277,6 +276,10 @@ SOLUCIÓN DE PROBLEMAS
     del juego ocurrió y, si puedes, una captura de pantalla
 
 HISTORIAL DE CAMBIOS
+  v1.2
+  - El parque vuelve a llamarse Verne World, como en el original
+    japonés (logotipo, emblema, fondos, textos y objetos)
+
   v1.1
   - El emblema del sombrero en la pantalla de nombres y en la guía dice
     ahora M.V., como el logotipo
@@ -315,5 +318,5 @@ CRÉDITOS
 SOLO EL PARCHE: nunca distribuyas la ROM original ni la ROM parcheada.
 Comparte solo este ZIP o el archivo del parche. Apoya el juego original.
 
-Compilación: git 557d3c32984c, tools/build.py
+Compilación: git 1cd738784bec, tools/build.py
 ```
