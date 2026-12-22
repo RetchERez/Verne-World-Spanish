@@ -1,10 +1,12 @@
-# Verne World - Traducción al español v1.0
+# Verne World - Traducción al español v1.1
 
 Parche de traducción al español para **Verne World** (Super Famicom, Banpresto, 1995): todos los diálogos, la guía de anfitriones, los menús, los objetos, el combate, la pantalla de nombres, el logotipo de título y los créditos.
 
 *Spanish translation patch for the Super Famicom RPG Verne World. A separate patch for the same Japanese ROM as the [English translation](https://github.com/RetchERez/Verne-World-English).*
 
-**Descarga:** [VerneWorld_Spanish_v1.0.zip](VerneWorld_Spanish_v1.0.zip) (un parche BPS y LEEME.txt)
+**Descarga:** [VerneWorld_Spanish_v1.1.zip](VerneWorld_Spanish_v1.1.zip) (un parche BPS y LEEME.txt)
+
+Versión anterior: [VerneWorld_Spanish_v1.0.zip](VerneWorld_Spanish_v1.0.zip)
 
 Necesitas tu propia ROM japonesa original, Verne World (Japan). No se incluye ningún archivo del juego.
 
@@ -22,7 +24,7 @@ Esta es una traducción automática hecha con Claude, dirigida por Retch.
 
 ```
 VERNE WORLD (SUPER FAMICOM) - TRADUCCIÓN AL ESPAÑOL
-Parche de traducción al español | v1.0 | 2026-12-21
+Parche de traducción al español | v1.1 | 2026-12-21
 
 Esta es una traducción automática hecha con Claude, dirigida por Retch.
 
@@ -47,7 +49,7 @@ INICIO RÁPIDO
 1. Extrae este ZIP y guarda LEEME.txt como referencia
 2. Consigue tu propia ROM japonesa limpia y SIN CABECERA (ver ROM DE
    ORIGEN más abajo) y comprueba su SHA-1 o su CRC32 antes de parchear
-3. Aplica VerneWorld_ES_v1.0.bps con una de las herramientas de CÓMO PARCHEAR
+3. Aplica VerneWorld_ES_v1.1.bps con una de las herramientas de CÓMO PARCHEAR
 4. Compara la ROM parcheada con ROM PARCHEADA más abajo y a jugar
 
 ROM DE ORIGEN (necesaria, no incluida)
@@ -64,7 +66,7 @@ ROM PARCHEADA (lo que debes obtener)
   SHA-256: 8025bda107e6f207c586c3d0f94ff080a6376d69adb1ffc7991d4c8eb9b65927
 
 ARCHIVO DEL PARCHE
-  VerneWorld_ES_v1.0.bps (272,331 bytes)
+  VerneWorld_ES_v1.1.bps (272,331 bytes)
   SHA-1:   70a90b9221ad34b1910124b4bba6350c14ad1f56
   SHA-256: d4530e1309faf055e955be2f29d79958d7b685309efc24db9d6d39cfbcb47098
 (No se indica el CRC32 del .bps: un archivo BPS termina con su propio
@@ -79,14 +81,14 @@ un juego roto.
 
 Floating IPS (Flips), Windows/Linux:
   1. Abre Flips y elige "Apply Patch"
-  2. Selecciona VerneWorld_ES_v1.0.bps y después tu ROM japonesa limpia
+  2. Selecciona VerneWorld_ES_v1.1.bps y después tu ROM japonesa limpia
   3. Guarda el resultado con otro nombre, por ejemplo
      "Verne World (ES).sfc"
   Si Flips dice que el parche no es para esta ROM, detente y no lo
   fuerces. Revisa los hashes de ROM DE ORIGEN y la sección sobre la
   cabecera más abajo.
   Línea de comandos:
-    flips --apply VerneWorld_ES_v1.0.bps "Verne World (Japan).sfc" "Verne World (ES).sfc"
+    flips --apply VerneWorld_ES_v1.1.bps "Verne World (Japan).sfc" "Verne World (ES).sfc"
 
 Parcheadores en línea:
   Los parcheadores en el navegador que aceptan BPS (por ejemplo Rom
@@ -275,6 +277,10 @@ SOLUCIÓN DE PROBLEMAS
     del juego ocurrió y, si puedes, una captura de pantalla
 
 HISTORIAL DE CAMBIOS
+  v1.1
+  - El emblema del sombrero en la pantalla de nombres y en la guía dice
+    ahora M.V., como el logotipo
+
   v1.0 (primera versión en español)
   - Traducción completa al español de los diálogos, la guía de
     anfitriones de la Biblioteca, los rótulos de lugares, los menús, los
@@ -309,5 +315,5 @@ CRÉDITOS
 SOLO EL PARCHE: nunca distribuyas la ROM original ni la ROM parcheada.
 Comparte solo este ZIP o el archivo del parche. Apoya el juego original.
 
-Compilación: git dd7c0ddd7cfb, tools/build.py
+Compilación: git 557d3c32984c, tools/build.py
 ```
