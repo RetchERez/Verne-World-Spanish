@@ -1,6 +1,6 @@
 # Verne World - Traducción al español v1.2
 
-Parche de traducción al español para **Verne World** (Super Famicom, Banpresto, 1995): todos los diálogos, la guía de anfitriones, los menús, los objetos, el combate, la pantalla de nombres, el logotipo de título y los créditos.
+Parche de traducción al español para **Verne World** (Super Famicom, Banpresto, 1995): todos los diálogos, la guía de anfitriones, los menús, los objetos, el combate, la pantalla de nombres, los carteles y los créditos.
 
 *Spanish translation patch for the Super Famicom RPG Verne World. A separate patch for the same Japanese ROM as the [English translation](https://github.com/RetchERez/Verne-World-English).*
 
