@@ -59,14 +59,14 @@ ROM DE ORIGEN (necesaria, no incluida)
 
 ROM PARCHEADA (lo que debes obtener)
   Tamaño:  4,194,304 bytes (32 Mbit, LoROM ampliada)
-  CRC32:   008d0204
-  SHA-1:   5c0719e217cad45a37af924282faf6bcd362e331
-  SHA-256: 52869f3505703fbbb59e1c8a04cd046dbde13b98122d0d49247e47ddbc0ffc6e
+  CRC32:   ab7d8ea1
+  SHA-1:   49cf90b6a33fb0f45dcffac2577d354c0997700b
+  SHA-256: 8025bda107e6f207c586c3d0f94ff080a6376d69adb1ffc7991d4c8eb9b65927
 
 ARCHIVO DEL PARCHE
-  VerneWorld_ES_v1.0.bps (271,688 bytes)
-  SHA-1:   c0319f279a43c8afe6cb2be703837475f9e15bf9
-  SHA-256: bea6e7ba79a5cc95f17e245f07c5f0cff386436b091a123d95cb95c60579eae9
+  VerneWorld_ES_v1.0.bps (272,331 bytes)
+  SHA-1:   70a90b9221ad34b1910124b4bba6350c14ad1f56
+  SHA-256: d4530e1309faf055e955be2f29d79958d7b685309efc24db9d6d39cfbcb47098
 (No se indica el CRC32 del .bps: un archivo BPS termina con su propio
 CRC32, así que el CRC32 de cualquier archivo BPS intacto es siempre
 2144df1c. Usa SHA-1 o SHA-256.)
@@ -180,8 +180,6 @@ NOTAS SOBRE LOS NOMBRES
     y en los menús, y las iniciales de los artículos del parque son MV
   - El fondo de la pantalla de nombres y de la guía dice ahora
     "BIENVENIDOS A MUNDO VERNE" y el título de la guía, "INFORMACIÓN"
-  - El pequeño emblema del sombrero en esos fondos sigue diciendo "V.W."
-    porque ese gráfico no se puede cambiar sin riesgo
   - Los pocos textos dibujados en inglés que quedan en el arte original,
     como "MISS!" o "STAND BY -OK-", también están en inglés en la versión
     japonesa y se dejan así
@@ -311,5 +309,5 @@ CRÉDITOS
 SOLO EL PARCHE: nunca distribuyas la ROM original ni la ROM parcheada.
 Comparte solo este ZIP o el archivo del parche. Apoya el juego original.
 
-Compilación: git f7105e44222a, tools/build.py
+Compilación: git dd7c0ddd7cfb, tools/build.py
 ```
