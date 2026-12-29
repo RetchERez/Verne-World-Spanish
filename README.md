@@ -322,3 +322,7 @@ Comparte solo este ZIP o el archivo del parche. Apoya el juego original.
 
 Compilación: git 1cd738784bec, tools/build.py
 ```
+
+---
+
+Proyecto de fans no oficial. Propiedad, reutilización y garantía: [aviso legal](LEGAL.md)
